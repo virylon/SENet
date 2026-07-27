@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pth
+*.pt
+data/
+results/
+runs/
+logs/
+Paper/
+checkpoints*/
+best_checkpoints*/
